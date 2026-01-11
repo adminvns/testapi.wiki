@@ -43,11 +43,3 @@ Chaos/negative testing toggles for realism
 Automation examples for QA tooling
 
 Public demo deployment for instant usage
-
-If you want, I can give:
-
-✔ shorter marketing-style version
-✔ more technical QA-focused version
-✔ architecture-focused version
-✔ problem/solution framing
-✔ OSS-style pitch for GitHub top section
